@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tjentic",
+  "description": "Apply the standards for developing TJentic's own repositories.",
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "skills": [
+    "./skills/tasks/"
+  ]
+}

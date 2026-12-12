@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "description": "Apply the standards for developing TJentic's own repositories.",
+  "name": "tjentic",
+  "skills": [
+    "./skills/tasks/"
+  ]
+}
